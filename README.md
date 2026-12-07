@@ -59,5 +59,5 @@ Movie Recommendation Assistant using Python, Streamlit, Pandas and Groq AI. Visi
 
 ## 🏗️ System Architecture
 
-![System Architecture](<img width="1600" height="900" alt="Architecure diagram png" src="https://github.com/user-attachments/assets/c5667305-c62b-420e-875a-4fb9877a92dd" />
+![System Architecture](<img width="1600" height="900" alt="Architecure diagram" src="https://github.com/user-attachments/assets/68880db1-00c2-4835-a19e-76d0b4474873" />
 )
