@@ -56,3 +56,8 @@ https://github.com/user-attachments/assets/9c7a29eb-a2eb-43e4-b593-bdf5247cc13f
 
 Movie Recommendation Assistant Project# Movie-recommend-Assistant_44120240
 Movie Recommendation Assistant using Python, Streamlit, Pandas and Groq AI. Visibility
+
+## 🏗️ System Architecture
+
+![System Architecture](<img width="1600" height="900" alt="Architecure diagram png" src="https://github.com/user-attachments/assets/c5667305-c62b-420e-875a-4fb9877a92dd" />
+)
