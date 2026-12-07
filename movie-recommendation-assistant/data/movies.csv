@@ -1,0 +1,176 @@
+movie_id,title,language,genres,year,rating,plot
+1,The Shawshank Redemption,English,Drama|Crime,1994,9.3,A banker jailed for a crime he denies builds an unlikely friendship and holds on to hope inside prison.
+2,The Godfather,English,Crime|Drama,1972,9.2,The aging head of a crime family tries to hand control to his reluctant youngest son.
+3,The Dark Knight,English,Action|Crime|Thriller,2008,9.0,Batman faces a chaos-loving criminal who pushes Gotham's heroes to their limits.
+4,Forrest Gump,English,Drama|Romance,1994,8.8,A kind-hearted man with a low IQ drifts through decades of American history while pining for his childhood friend.
+5,Inception,English,Sci-Fi|Thriller|Action,2010,8.8,A thief who steals secrets from dreams is offered a chance to plant an idea instead.
+6,The Matrix,English,Sci-Fi|Action,1999,8.7,A hacker discovers that his everyday world is a simulation and joins a rebellion against it.
+7,Interstellar,English,Sci-Fi|Drama|Adventure,2014,8.7,Astronauts travel through a wormhole in search of a new home for a dying Earth.
+8,Gladiator,English,Action|Drama|History,2000,8.5,A betrayed Roman general is forced into the arena and seeks justice for his family.
+9,The Lion King,English,Animation|Family|Musical,1994,8.5,A young lion prince flees his kingdom and must learn to reclaim his place.
+10,Toy Story,English,Animation|Family|Comedy,1995,8.3,A cowboy doll feels threatened when a flashy space ranger toy becomes his owner's new favourite.
+11,Finding Nemo,English,Animation|Family|Adventure,2003,8.2,An anxious clownfish crosses the ocean to find his missing son with help from a forgetful blue tang.
+12,Up,English,Animation|Family|Adventure,2009,8.3,A widowed balloon salesman ties thousands of balloons to his house and sets off for South America.
+13,Inside Out,English,Animation|Family|Comedy,2015,8.1,The emotions inside a young girl's mind struggle to guide her through a difficult move to a new city.
+14,Coco,English,Animation|Family|Musical,2017,8.4,A music-loving boy enters the Land of the Dead to uncover the story behind his family's ban on music.
+15,The Grand Budapest Hotel,English,Comedy|Adventure|Crime,2014,8.1,A legendary concierge and his young lobby boy are caught up in a caper over a priceless painting.
+16,Mamma Mia!,English,Musical|Comedy|Romance,2008,6.5,"A bride-to-be invites three possible fathers to her wedding on a sunny Greek island, with ABBA songs throughout."
+17,La La Land,English,Musical|Romance|Drama,2016,8.0,A jazz pianist and an aspiring actress chase their dreams in Los Angeles while falling in love.
+18,The Princess Bride,English,Fantasy|Adventure|Romance|Comedy,1987,8.0,"A farmhand sets out to rescue his true love in a storybook tale of swordfights, giants and wit."
+19,Back to the Future,English,Sci-Fi|Comedy|Adventure,1985,8.5,A teenager is accidentally sent thirty years into the past in a time-travelling car and must fix history.
+20,Groundhog Day,English,Comedy|Romance|Fantasy,1993,8.0,A cynical weatherman finds himself living the same day over and over in a small town.
+21,Home Alone,English,Comedy|Family,1990,7.7,A boy accidentally left behind at Christmas defends his house against two bumbling burglars.
+22,The Intern,English,Comedy|Drama,2015,7.1,A retired widower becomes a senior intern at a fashion start-up and bonds with its busy founder.
+23,Paddington 2,English,Comedy|Family|Adventure,2017,7.8,A polite bear is wrongly jailed for theft and his adoptive family works to clear his name.
+24,Knives Out,English,Mystery|Comedy|Crime,2019,7.9,A famous detective investigates the death of a wealthy novelist surrounded by a scheming family.
+25,Se7en,English,Crime|Thriller|Mystery,1995,8.6,Two detectives hunt a serial killer whose crimes follow a disturbing pattern.
+26,The Silence of the Lambs,English,Thriller|Crime|Horror,1991,8.6,A young FBI trainee seeks the help of an imprisoned genius to catch another killer.
+27,Gone Girl,English,Thriller|Mystery|Drama,2014,8.1,A man becomes the prime suspect when his wife disappears on their wedding anniversary.
+28,Prisoners,English,Thriller|Crime|Mystery,2013,8.1,A desperate father takes matters into his own hands after his daughter and her friend vanish.
+29,Shutter Island,English,Thriller|Mystery,2010,8.2,A U.S. marshal investigates a missing patient at a remote hospital for the criminally insane.
+30,Mad Max: Fury Road,English,Action|Adventure|Sci-Fi,2015,8.1,"In a desert wasteland, a drifter and a rebel driver flee a tyrant in a relentless chase."
+31,John Wick,English,Action|Thriller|Crime,2014,7.4,A retired hitman returns to the underworld to avenge a personal loss.
+32,Die Hard,English,Action|Thriller,1988,8.2,An off-duty policeman fights terrorists who have taken over a skyscraper on Christmas Eve.
+33,Raiders of the Lost Ark,English,Adventure|Action,1981,8.4,An archaeologist races a rival to find a legendary relic before it falls into the wrong hands.
+34,Jurassic Park,English,Adventure|Sci-Fi|Thriller,1993,8.2,A theme park of cloned dinosaurs turns dangerous when its security systems fail.
+35,The Lord of the Rings: The Fellowship of the Ring,English,Fantasy|Adventure|Drama,2001,8.8,A young hobbit and eight companions set out to destroy a powerful ring.
+36,Harry Potter and the Prisoner of Azkaban,English,Fantasy|Adventure|Family,2004,7.9,Harry returns for a third year at wizarding school as a dangerous escaped prisoner is said to be hunting him.
+37,The Notebook,English,Romance|Drama,2004,7.8,A man reads an old love story to a woman in a nursing home about a couple from different social classes.
+38,Titanic,English,Romance|Drama,1997,7.9,A young artist and a wealthy passenger fall in love aboard the ill-fated ocean liner.
+39,Pride & Prejudice,English,Romance|Drama,2005,7.8,A spirited young woman and a proud gentleman misjudge each other in Regency-era England.
+40,Before Sunrise,English,Romance|Drama,1995,8.1,Two strangers meet on a train and spend one night walking and talking through Vienna.
+41,Eternal Sunshine of the Spotless Mind,English,Romance|Sci-Fi|Drama,2004,8.3,"After a painful breakup, a man undergoes a procedure to erase his memories of his partner."
+42,About Time,English,Romance|Comedy|Fantasy,2013,7.8,A young man learns the men in his family can travel in time and uses it to find love.
+43,Crazy Rich Asians,English,Romance|Comedy,2018,6.9,A professor travels to Singapore to meet her boyfriend's very wealthy and watchful family.
+44,The Conjuring,English,Horror|Mystery,2013,7.5,Paranormal investigators help a family terrorized by a dark presence in their farmhouse.
+45,Get Out,English,Horror|Thriller|Mystery,2017,7.7,A young man visiting his girlfriend's family estate senses that something is deeply wrong.
+46,A Quiet Place,English,Horror|Thriller|Sci-Fi,2018,7.5,A family must live in silence to avoid creatures that hunt by sound.
+47,Schindler's List,English,Drama|History|War,1993,9.0,A businessman in wartime Poland gradually uses his factory to protect Jewish workers.
+48,Saving Private Ryan,English,War|Drama|Action,1998,8.6,A squad of soldiers is sent behind enemy lines to bring one paratrooper home.
+49,1917,English,War|Drama|Thriller,2019,8.2,Two young soldiers race across enemy territory to deliver a message that could save many lives.
+50,Dunkirk,English,War|Drama|History|Thriller,2017,7.8,"Soldiers, sailors and pilots try to evacuate a stranded army from a French beach."
+51,Rocky,English,Sports|Drama,1976,8.1,A small-time Philadelphia boxer gets a shot at the heavyweight title.
+52,Moneyball,English,Sports|Drama|Biography,2011,7.6,A baseball manager with a tiny budget uses statistics to build a competitive team.
+53,Whiplash,English,Drama|Musical,2014,8.5,An ambitious young drummer is pushed to extremes by a ruthless music instructor.
+54,The Social Network,English,Drama|Biography,2010,7.8,The story of how a Harvard student's website grew into a global company and a legal fight.
+55,A Beautiful Mind,English,Drama|Biography|Romance,2001,8.2,A brilliant mathematician struggles with his mind while making a landmark contribution to his field.
+56,Good Will Hunting,English,Drama|Romance,1997,8.3,A janitor with a gift for mathematics meets a therapist who challenges him to face his past.
+57,The Pursuit of Happyness,English,Drama|Biography,2006,8.0,A struggling salesman and his young son face homelessness while he chases a stockbroker internship.
+58,Little Miss Sunshine,English,Comedy|Drama|Family,2006,7.8,A dysfunctional family drives a battered van across the country to a children's beauty pageant.
+59,Superbad,English,Comedy,2007,7.6,Two high-school friends try to get through one chaotic night before graduation.
+60,The Hangover,English,Comedy,2009,7.7,Three friends wake up after a bachelor party in Las Vegas with no memory and a missing groom.
+61,Arrival,English,Sci-Fi|Drama|Mystery,2016,7.9,A linguist is recruited to communicate with mysterious visitors whose ships have landed on Earth.
+62,Blade Runner 2049,English,Sci-Fi|Thriller|Drama,2017,8.0,A new replicant hunter uncovers a long-buried secret that could upend society.
+63,Ratatouille,English,Animation|Family|Comedy,2007,8.1,A rat with a gift for cooking teams up with a clumsy kitchen worker in a famous Paris restaurant.
+64,WALL-E,English,Animation|Family|Sci-Fi|Adventure,2008,8.4,A lonely waste-collecting robot follows a sleek probe robot on a journey through space.
+65,Soul,English,Animation|Family|Musical|Comedy,2020,8.0,A jazz teacher's spirit gets separated from his body just before his big break.
+66,Spider-Man: Into the Spider-Verse,English,Animation|Action|Adventure,2018,8.4,A Brooklyn teenager meets Spider-People from other dimensions and learns what it takes to wear the mask.
+67,Avengers: Endgame,English,Action|Adventure|Sci-Fi,2019,8.4,The remaining heroes assemble for a final attempt to undo a universe-altering loss.
+68,Black Panther,English,Action|Adventure|Sci-Fi,2018,7.3,A young king returns home to the hidden nation of Wakanda to claim the throne.
+69,Top Gun: Maverick,English,Action|Drama,2022,8.2,A veteran test pilot trains a team of graduates for a dangerous mission.
+70,Everything Everywhere All at Once,English,Sci-Fi|Comedy|Action|Drama,2022,7.8,A tired laundromat owner is pulled into a multiverse adventure to save the world.
+71,Oppenheimer,English,Biography|Drama|History,2023,8.3,The story of the physicist who led the wartime project to build the first atomic bomb.
+72,Barbie,English,Comedy|Fantasy|Adventure,2023,6.8,A doll living in a perfect pink world heads to the real world after an existential crisis.
+73,The Intouchables,French,Comedy|Drama|Biography,2011,8.5,A wealthy man with quadriplegia hires an unlikely caregiver from the projects and an unexpected friendship grows.
+74,Amelie,French,Romance|Comedy,2001,8.3,A shy Parisian waitress secretly sets out to improve the lives of the people around her.
+75,Parasite,Korean,Thriller|Drama|Comedy,2019,8.5,A struggling family schemes its way into the lives of a wealthy household.
+76,Train to Busan,Korean,Horror|Action|Thriller,2016,7.6,Passengers on a high-speed train fight to survive a sudden outbreak.
+77,Spirited Away,Japanese,Animation|Fantasy|Family,2001,8.6,A girl wanders into a world of spirits and must work in a bathhouse to free her parents.
+78,Your Name,Japanese,Animation|Romance|Fantasy|Drama,2016,8.4,Two teenagers who have never met begin swapping bodies and trying to find each other.
+79,3 Idiots,Hindi,Comedy|Drama,2009,8.4,Two friends search for their long-lost college buddy who taught them to chase excellence rather than grades.
+80,Dangal,Hindi,Sports|Drama|Biography,2016,8.3,A former wrestler trains his daughters to become world-class competitors.
+81,Lagaan,Hindi,Sports|Drama|History|Musical,2001,8.1,Villagers under colonial rule accept a cricket match as a way to escape a crushing tax.
+82,Dilwale Dulhania Le Jayenge,Hindi,Romance|Drama|Musical,1995,8.0,Two young travellers fall in love in Europe but must win over a strict family back in India.
+83,Zindagi Na Milegi Dobara,Hindi,Comedy|Drama|Adventure,2011,8.1,Three friends take a bachelor road trip across Spain and rediscover themselves.
+84,Queen,Hindi,Comedy|Drama|Adventure,2013,8.2,A shy woman takes her European honeymoon alone after her wedding is called off and finds her confidence.
+85,Barfi!,Hindi,Romance|Comedy|Drama,2012,8.1,A cheerful deaf and mute man charms two very different women across decades.
+86,Taare Zameen Par,Hindi,Drama|Family,2007,8.3,A new art teacher discovers why a creative eight-year-old struggles at school.
+87,PK,Hindi,Comedy|Sci-Fi|Drama,2014,8.1,An innocent alien on Earth asks blunt questions about faith and society.
+88,Munna Bhai M.B.B.S.,Hindi,Comedy|Drama,2003,8.1,A good-hearted gangster pretends to be a medical student to fulfil his father's dream.
+89,Andhadhun,Hindi,Thriller|Crime|Comedy|Mystery,2018,8.2,A pianist who pretends to be blind gets drawn into a murder he was not meant to witness.
+90,Kahaani,Hindi,Thriller|Mystery,2012,8.1,A pregnant woman searches Kolkata for her missing husband.
+91,Gangs of Wasseypur,Hindi,Crime|Action|Drama,2012,8.2,A decades-long feud between coal-mining families unfolds in a small town.
+92,Sholay,Hindi,Action|Adventure|Comedy,1975,8.1,Two petty crooks are hired by a retired police chief to capture a feared bandit.
+93,Swades,Hindi,Drama,2004,8.2,An NRI scientist visits his homeland and is moved to help a village.
+94,Chak De! India,Hindi,Sports|Drama,2007,8.1,A disgraced hockey player coaches the national women's team and unites a divided squad.
+95,Bhaag Milkha Bhaag,Hindi,Sports|Biography|Drama,2013,8.2,"The life of the sprinter nicknamed the Flying Sikh, from a painful childhood to the world stage."
+96,Piku,Hindi,Comedy|Drama|Family,2015,7.6,A daughter and her eccentric father take a road trip from Delhi to Kolkata.
+97,Jab We Met,Hindi,Romance|Comedy|Musical,2007,7.9,A heartbroken businessman is changed by a talkative girl he meets on a train.
+98,Yeh Jawaani Hai Deewani,Hindi,Romance|Comedy|Drama,2013,7.2,Four friends reunite after years apart and confront the choices that shaped them.
+99,Rang De Basanti,Hindi,Drama|History,2006,8.1,A group of carefree college friends is moved to action after acting in a film about freedom fighters.
+100,Dil Chahta Hai,Hindi,Comedy|Drama|Romance,2001,8.1,Three close friends take different paths in love and life as their friendship is tested.
+101,Hera Pheri,Hindi,Comedy,2000,8.2,Three broke men stumble into a series of misunderstandings after a wrong-number phone call.
+102,Stree,Hindi,Horror|Comedy,2018,7.5,Residents of a small town fear a mysterious spirit who visits during a yearly festival.
+103,Badhaai Ho,Hindi,Comedy|Family|Drama,2018,7.9,A young man is embarrassed when his middle-aged parents announce a surprise pregnancy.
+104,Article 15,Hindi,Crime|Drama|Thriller,2019,8.1,A new police officer in a rural district uncovers caste-based injustice while investigating a missing-girls case.
+105,Uri: The Surgical Strike,Hindi,War|Action|Drama,2019,8.2,Indian special forces plan a cross-border mission after a deadly attack on an army base.
+106,Gully Boy,Hindi,Drama|Musical,2019,7.9,A young man from a Mumbai slum finds his voice as a street rapper.
+107,Super 30,Hindi,Biography|Drama,2019,7.9,A mathematics teacher coaches thirty underprivileged students for the IIT entrance exam.
+108,Tumbbad,Hindi,Horror|Fantasy|Thriller,2018,8.2,A greedy man pursues the hidden treasure of a cursed god in a rain-soaked village.
+109,Jawan,Hindi,Action|Thriller,2023,7.0,A man with a mysterious past sets out to right social wrongs with a team of women.
+110,Bajrangi Bhaijaan,Hindi,Drama|Comedy|Family,2015,8.1,A devoted man travels across the border to reunite a mute girl with her family.
+111,Kapoor & Sons,Hindi,Drama|Family|Comedy,2016,7.6,Two estranged brothers return home to their grandfather and old family tensions surface.
+112,Highway,Hindi,Drama|Romance|Adventure,2014,7.6,A young woman kidnapped just before her wedding finds unexpected freedom on the road.
+113,Wake Up Sid,Hindi,Drama|Romance|Comedy,2009,7.6,A carefree rich kid grows up after meeting a young writer in Mumbai.
+114,Masaan,Hindi,Drama|Romance,2015,8.1,Two intertwined stories of grief and hope unfold on the banks of the Ganges in Varanasi.
+115,Newton,Hindi,Comedy|Drama,2017,7.6,An idealistic clerk tries to conduct fair elections in a conflict-ridden forest area.
+116,Rockstar,Hindi,Drama|Romance|Musical,2011,7.7,A college student chasing pain to fuel his music rises from Delhi to global fame.
+117,Dhoom 2,Hindi,Action|Crime|Thriller,2006,6.5,A police officer chases a master thief who stages elaborate heists around the world.
+118,Special 26,Hindi,Crime|Thriller|Drama,2013,8.0,A gang poses as government officers to carry out a series of elaborate raids.
+119,Vikram,Tamil,Action|Thriller|Crime,2022,8.3,A special agent investigates a series of masked killings that lead to a powerful drug network.
+120,Kaithi,Tamil,Action|Thriller|Crime,2019,8.5,A just-released prisoner must help police survive one night against a dangerous gang.
+121,Master,Tamil,Action|Thriller|Drama,2021,7.3,An alcoholic professor posted to a juvenile home takes on a ruthless gangster.
+122,Asuran,Tamil,Action|Drama|Crime,2019,8.4,A farmer pushed to the edge protects his family from a powerful landlord's wrath.
+123,Vada Chennai,Tamil,Crime|Drama|Action,2018,8.4,A carrom player gets pulled into gang rivalry in the North Chennai neighbourhood.
+124,Super Deluxe,Tamil,Comedy|Drama|Crime,2019,8.4,Several intersecting stories of ordinary people take unexpected turns in a single day.
+125,96,Tamil,Romance|Drama,2018,8.5,Two former classmates spend one night together at a school reunion after twenty-two years.
+126,Soorarai Pottru,Tamil,Drama|Biography,2020,8.7,A determined man from a small village dreams of launching an affordable airline.
+127,Jai Bhim,Tamil,Drama|Crime|Biography,2021,8.8,A lawyer fights for justice for a tribal family after a man is taken into police custody.
+128,Karnan,Tamil,Action|Drama,2021,8.0,A young man from a neglected village stands up against discrimination and police oppression.
+129,Ratsasan,Tamil,Thriller|Crime|Mystery,2018,8.3,An aspiring director turned police officer hunts a killer who targets schoolgirls.
+130,Thani Oruvan,Tamil,Action|Thriller|Crime,2015,8.4,A sharp IPS officer goes up against a respected scientist who runs a criminal network.
+131,Vikram Vedha,Tamil,Action|Crime|Thriller|Mystery,2017,8.3,A tough police officer hunts a gangster who surrenders and tells him stories that blur right and wrong.
+132,Pariyerum Perumal,Tamil,Drama,2018,8.6,A law student from an oppressed community faces discrimination while chasing his dream.
+133,Kaaka Muttai,Tamil,Comedy|Drama|Family,2014,8.4,Two slum brothers desperately try to taste a pizza they cannot afford.
+134,Aaranya Kaandam,Tamil,Crime|Thriller|Action,2010,8.2,"A single night of double-crosses unfolds between a gangster, his mistress and a rival."
+135,Autograph,Tamil,Drama|Romance,2004,8.2,A film director looks back at three loves from different stages of his life.
+136,Vinnaithaandi Varuvaayaa,Tamil,Romance|Drama|Musical,2010,8.1,"A young filmmaker falls for his landlord's daughter, who is a Christian and from a different background."
+137,Alaipayuthey,Tamil,Romance|Drama|Musical,2000,7.9,A couple who married in secret struggles with everyday life and family pressure.
+138,Minnale,Tamil,Romance|Comedy|Musical,2001,7.4,A confident young man tries to win over a woman who still carries a past memory.
+139,Anbe Sivam,Tamil,Comedy|Drama|Adventure,2003,8.6,Two very different men are stranded together on a journey and learn from each other.
+140,Nayakan,Tamil,Crime|Drama,1987,8.6,A man rises from the Mumbai slums to become a feared and respected don.
+141,Thalapathi,Tamil,Action|Drama|Crime,1991,8.1,A loyal friendship between a street fighter and a local don is tested over years.
+142,Mouna Ragam,Tamil,Romance|Drama,1986,8.4,A woman forced into an arranged marriage slowly learns to see her husband differently.
+143,Enthiran,Tamil,Sci-Fi|Action|Romance,2010,7.1,A scientist's humanoid robot gains emotions and complicates his creator's life.
+144,Demonte Colony,Tamil,Horror|Thriller,2015,7.2,Four friends who spend the night in a cursed house face the consequences of their dare.
+145,Pizza,Tamil,Horror|Thriller|Mystery,2012,7.6,A pizza delivery man gets caught up in strange events at a haunted house.
+146,Maanagaram,Tamil,Action|Thriller|Crime,2017,8.1,Several strangers in Chennai find their lives colliding after a case of mistaken identity.
+147,Mandela,Tamil,Comedy|Drama,2021,8.5,A village barber becomes the deciding vote in a local election and everyone wants his support.
+148,Love Today,Tamil,Comedy|Romance|Drama,2022,7.6,A couple swaps phones for a day to test their relationship before marriage.
+149,Ponniyin Selvan: I,Tamil,History|Adventure|Drama|Action,2022,7.6,A prince's spy travels across the Chola kingdom as palace intrigue builds around the throne.
+150,Viduthalai Part 1,Tamil,Crime|Drama|Thriller,2023,8.3,A young police constable is posted to a forest to track a rebel leader.
+151,Maamannan,Tamil,Drama|Action,2023,7.6,A politician and his son confront a powerful rival over caste and honour.
+152,Jailer,Tamil,Action|Comedy|Crime,2023,7.0,A retired jailer sets out on a mission after his family is threatened.
+153,Maharaja,Tamil,Thriller|Crime|Drama,2024,8.5,A barber files a complaint about a stolen dustbin and the case becomes much bigger than it seems.
+154,Lubber Pandhu,Tamil,Sports|Comedy|Drama,2024,8.0,A tennis-ball cricket rivalry between two men turns into a family story.
+155,Good Night,Tamil,Comedy|Drama|Family|Romance,2023,7.8,A man whose loud snoring causes trouble in his marriage tries to fix his sleep problem.
+156,Parking,Tamil,Drama|Thriller,2023,7.9,A petty dispute over parking space between two tenants slowly spirals out of control.
+157,Thuppakki,Tamil,Action|Thriller,2012,7.9,An army officer on holiday in Mumbai uncovers a sleeper-cell plot and decides to stop it.
+158,Drishyam,Malayalam,Thriller|Crime|Drama|Mystery,2013,8.2,A cable operator goes to extraordinary lengths to protect his family after an unexpected crisis.
+159,Premam,Malayalam,Romance|Comedy|Drama,2015,8.1,A man's first loves at different stages of life shape him into who he is.
+160,Manjummel Boys,Malayalam,Adventure|Thriller|Drama,2024,8.2,A group of friends on a trip to Kodaikanal face a rescue challenge in a dangerous cave.
+161,Kumbalangi Nights,Malayalam,Drama|Comedy|Romance,2019,8.5,Four brothers in a fishing village slowly learn to rebuild their broken home.
+162,Bangalore Days,Malayalam,Comedy|Drama|Romance,2014,8.3,Three cousins find their paths in Bangalore as they chase love and careers.
+163,Minnal Murali,Malayalam,Action|Comedy|Fantasy|Sci-Fi,2021,7.8,A small-town tailor gets superpowers after being struck by lightning.
+164,Angamaly Diaries,Malayalam,Crime|Action|Drama,2017,7.6,A young man rises through the street politics and pork-trade rivalries of a Kerala town.
+165,Baahubali: The Beginning,Telugu,Action|Adventure|Drama|Fantasy,2015,8.0,A young man discovers his royal lineage while climbing a mighty waterfall and fighting for a kingdom.
+166,RRR,Telugu,Action|Drama|History,2022,7.8,Two fictional revolutionaries form a friendship while taking on colonial rule in the 1920s.
+167,Eega,Telugu,Fantasy|Action|Comedy,2012,7.7,A murdered man is reborn as a housefly and sets out for revenge.
+168,Jersey,Telugu,Sports|Drama,2019,8.4,A failed cricketer attempts a comeback at an age when many consider his career over.
+169,Sita Ramam,Telugu,Romance|Drama|War,2022,8.5,A young woman delivers a letter that was never sent and uncovers a love story from the past.
+170,Pushpa: The Rise,Telugu,Action|Crime|Drama,2021,7.6,A labourer rises through the ranks of a red-sandalwood smuggling syndicate.
+171,Magadheera,Telugu,Action|Fantasy|Romance,2009,7.7,A motorcycle racer discovers a link to a warrior from a past life.
+172,Mahanati,Telugu,Biography|Drama,2018,8.4,"The life of a legendary South Indian film actress, from child star to icon."
+173,Kantara,Kannada,Action|Thriller|Drama|Fantasy,2022,8.2,A rebellious villager faces a forest officer in a story rooted in local folklore and spirit worship.
+174,KGF: Chapter 1,Kannada,Action|Crime|Drama,2018,8.2,A young man rises to power in the Kolar gold fields of 1970s India.
+175,777 Charlie,Kannada,Adventure|Comedy|Drama|Family,2022,8.7,A lonely factory worker's life changes when a stray dog adopts him.
